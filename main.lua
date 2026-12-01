@@ -10,7 +10,9 @@ local WhiteList = {
 function onPlayerAdded(plr)
 	local userID = plr.UserId
     if WhiteList[userID] then
-      print(plr.Name, `Is admin`)
+     	print(plr.Name, `Is admin`)
+	else
+		print(plr.Name, `Is member`)
     end
 end
 
