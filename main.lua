@@ -16,7 +16,7 @@ function onPlayerAdded(plr)
     end
 end
 
-for _,plr in players:GetPlayers() do
+for _,plr in players:GetChildren() do
 	onPlayerAdded(plr)
 end
 
