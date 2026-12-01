@@ -7,9 +7,15 @@ local WhiteList = {
   [11713854545] = true;
 }
 
-Players.PlayerAdded:Connect(function(plr: Player)
-	  local userID = plr.UserId
+function onPlayerAdded(plr)
+	local userID = plr.UserId
     if WhiteList[userID] then
       print(plr.Name, `Is admin`)
     end
-end)
+end
+
+for _,plr in players:GetChildren() do
+	onPlayerAdded(plr)
+end
+
+Players.PlayerAdded:Connect(onPlayerAdded)
