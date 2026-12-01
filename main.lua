@@ -3,7 +3,7 @@ print(`start`)
 local Data = require(game.ServerScriptService.Data)
 local Players = game.Players
 local WhiteList = {
-  [11845148962[ = true;
+  [11845148962] = true;
   [11713854545] = true;
 }
 
