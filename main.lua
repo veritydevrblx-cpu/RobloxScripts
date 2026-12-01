@@ -1,3 +1,5 @@
+print(`start`)
+
 local Data = require(game.ServerScriptService.Data)
 local Players = game.Players
 local WhiteList = {
